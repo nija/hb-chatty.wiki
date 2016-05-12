@@ -1,10 +1,11 @@
 # 20160511
 Dear Diary,
-Today I finished testing the ORM, all the data relationships, and wrote a janky test function. I started working on the second API route and now I am convinced Flask is trying to kill me with frustration.
+Today I finished testing the ORM, all the data relationships, and wrote a janky test function which worked surprisingly well. I started working on the second API route, and had to retrace my steps because the code I moved from my POC file to their respective places in my project did not work as expected. I am convinced Flask is trying to kill me, as it is creating two entries in my database for one instance. Note that this behavior does not appear with my janky test function in model.py...
+-TODO: Move tests into a big-girl test harness in tests.py so coveralls can grok them
 
 # 20160510
 Dear Diary,
-Today I worked on the data model and ORM (Object Relational Mapping), and the relationships between my tables. I ended my day tired and content.
+Today I worked on the data model and ORM (Object Relational Mapping), and the relationships between my tables. To be less intimidated, I created a POC project and started coding a baby version of my ORM. I ended my day tired and content, with 4 of my 5 classes/tables and their relationships working.
 
 # 20160509
 Dear Diary,
