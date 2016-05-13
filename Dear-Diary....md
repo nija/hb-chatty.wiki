@@ -1,16 +1,16 @@
 # 20160511
-Dear Diary,
-Today I finished testing the ORM, all the data relationships, and wrote a janky test function which worked surprisingly well. I started working on the second API route, and had to retrace my steps because the code I moved from my POC file to their respective places in my project did not work as expected. I am convinced Flask is trying to kill me, as it is creating two entries in my database for one instance. Note that this behavior does not appear with my janky test function in model.py...
+Dear Diary,  
+Today I finished testing the ORM, all the data relationships, and wrote a janky test function which worked surprisingly well. I started working on the second API route, and had to retrace my steps because the code I moved from my POC file to their respective places in my project did not work as expected. I am convinced Flask is trying to kill me, as it is creating two entries in my database for one instance. Note that this behavior does not appear with my janky test function in model.py...  
 -TODO: Move tests into a big-girl test harness in tests.py so coveralls can grok them
 
 # 20160510
-Dear Diary,
+Dear Diary,  
 Today I worked on the data model and ORM (Object Relational Mapping), and the relationships between my tables. To be less intimidated, I created a POC project and started coding a baby version of my ORM. I ended my day tired and content, with 4 of my 5 classes/tables and their relationships working.
 
 # 20160509
-Dear Diary,
+Dear Diary,  
 Today I mostly worked on my data model and bits of the front-end. At the end of the class day, I felt overwhelmed and discouraged. My mentor, Phil, was amazing and got me thinking about coding up APIs and showed me a much better way to break up the project. We also coded up my first basic API route, and it worked! I also rethought through the front-end and abandoned my previous approach in favor of a more modular one. At the end of the day, I felt motivated.
 
 # 20160507
-Dear Diary,
+Dear Diary,  
 Today, I set up the skeleton of my project, TravisCI, and Coveralls, and wrote my landing page route test. I feel accomplished!
