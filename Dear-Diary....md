@@ -1,5 +1,6 @@
 # 20160512
-Flask tried to outsmart me, but I squashed those bugs hard today. Data model/ORM is done and restarts won't clobber the database now. One API route down, five more API routes to go...
+Flask tried to outsmart me, but I squashed those bugs hard today. Data model/ORM is done and restarts won't clobber the database now. One API route down, five more API routes to go before I can declare partial victory...   
+P.S. I occurs to me I should try writing these diary entries in the mornings and not at the end of the day when I'm loopy and my brain has melted.   
 
 # 20160511
 Dear Diary,  
