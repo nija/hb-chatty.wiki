@@ -1,3 +1,6 @@
+# 20160512
+Flask tried to outsmart me, but I squashed those bugs hard today. Data model/ORM is done and restarts won't clobber the database now. One API route down, five more API routes to go...
+
 # 20160511
 Dear Diary,  
 Today I finished testing the ORM, all the data relationships, and wrote a janky test function which worked surprisingly well. I started working on the second API route, and had to retrace my steps because the code I moved from my POC file to their respective places in my project did not work as expected. I am convinced Flask is trying to kill me, as it is creating two entries in my database for one instance. Note that this behavior does not appear with my janky test function in model.py...  
