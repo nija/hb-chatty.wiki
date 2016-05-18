@@ -1,4 +1,17 @@
-# 20160512
+# 20160518   
+I refactored all the things today!
+
+
+# 20160517
+I figured out my JSON serialization was flawed and fixed that. I also modified my python Message class to be far simpler for the API and the Javascript front-end. I gave thanks to the tech deities that I did not have to use XML because XML is even crazier than JSON. Next up is refactoring and moving all the test code into tests.py so coveralls will know about it, and researching Javascript polling and/or web sockets.   
+
+# 20160516   
+I started tackling the front-end Javascript code and got a few event handlers working. I'm having a really weird issue reading JSON objects in Javascript. I feel frustrated, and like I need more sleep.   
+
+# 20160513   
+I finished almost all the API routes today! Also, I realized I wanted more routes than I had initially planned on, so I implemented those too.   
+
+# 20160512   
 Flask tried to outsmart me, but I squashed those bugs hard today. Data model/ORM is done and restarts won't clobber the database now. One API route down, five more API routes to go before I can declare partial victory...   
 P.S. I occurs to me I should try writing these diary entries in the mornings and not at the end of the day when I'm loopy and my brain has melted.   
 
