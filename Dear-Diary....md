@@ -1,6 +1,17 @@
-# 20160518   
-I refactored all the things today!
+# 20160524   
+Today I wrestled with Flask's testing framework. While I did manage to get my code up to 68% coverage, I'm unhappy with the depth of my current understanding of the design of the Flask session model. I feel that there's intricacies that I want to understand more, and, until then, seeing my test code will continue to leave me with a grumpy offendedness.
 
+# 20160523   
+Today I added skeleton code for an artisinal bot, and wrote more unittests.
+
+# 20160520   
+MVP complete! Celebration time!
+
+# 20160519   
+Today I started looking at Javascript polling and web sockets. I decided against web sockets because, although they'd be fun, I want to add a bot first.
+
+# 20160518   
+I refactored all the things today! This is making everything so much nicer.
 
 # 20160517
 I figured out my JSON serialization was flawed and fixed that. I also modified my python Message class to be far simpler for the API and the Javascript front-end. I gave thanks to the tech deities that I did not have to use XML because XML is even crazier than JSON. Next up is refactoring and moving all the test code into tests.py so coveralls will know about it, and researching Javascript polling and/or web sockets.   
