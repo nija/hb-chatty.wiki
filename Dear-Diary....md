@@ -1,6 +1,26 @@
+# 20160607
+Dear Diary,   
+I got stressed while thinking about Career Day, and coded up a small feature to reduce my anxiety. Now the bot can display a plot summary of a movie given the title. 
+
+# 20160606
+Dear Diary,   
+I started making all the stuff responsive. The site is now usable on mobile! I then started making another bot and realized I needed a timer class, which I then built but did not incorporate into the main project.
+
+# 20160605
+Dear Diary,   
+I refactored the Listener class and the chat bot class.
+
+# 20160603
+Dear Diary,   
+I continued making things pretty by Bootstapping all the things! I also added a visual elements to show the users in the room.
+
+# 20160602
+Dear Diary,   
+I started making things pretty by Bootstapping all the things!
+
 # 20160601
 Dear Diary,   
-Today I finished integrating the listener, added the story feature to the bot, refactored a bunch of code, and generally made things better.
+Today I switched to a more accurate weather api (Wunderground) and fixed a bug in how users are added to rooms. It's feature complete! I celebrated by eating fancy cheese and crackers, drinking apricot cider, and learning about threads!
 
 # 20160531
 Dear Diary,   
