@@ -1,18 +1,42 @@
-# 20160524
-Dear Diary,
+# 20160601
+Dear Diary,   
+Today I finished integrating the listener, added the story feature to the bot, refactored a bunch of code, and generally made things better.
 
+# 20160531
+Dear Diary,   
+Today I finished integrating the listener, added the story feature to the bot, refactored a bunch of code, and generally made things better.
+
+# 20160530
+Dear Diary,   
+Today I delved into why exactly I was getting a weird timeout issue. It turns out the development server that ships with Flask in a single process server, and was waiting on one response to complete the second response. I worked around the issue by setting my app to have more than one process. It was not a well-documented fix.
+
+# 20160526
+Dear Diary,   
+Today I integrated the one-way event bus into my main program and managed to throughly break my server with a strange time-out.
+
+# 20160526
+Dear Diary,   
+Today I fleshed out proof-of-concept event bus and listener, and wrote basic tests for all the components.
+
+# 20160525
+Dear Diary,   
+Today I plunged into writing the event bus and listener. I have a basic proof of concept that I need to flesh out and integrate.
+
+# 20160524
+Dear Diary,   
+Toady I worked more on test coverage.
 
 # 20160524   
-Dear Diary,
+Dear Diary,   
 Today I wrestled with Flask's testing framework. While I did manage to get my code up to 68% coverage, I'm unhappy with the depth of my current understanding of the design of the Flask session model. I feel that there's intricacies that I want to understand more, and, until then, seeing my test code will continue to leave me with a grumpy offendedness.
 Today we had a lecture on runtime and big-O notation. I want to rewrite prior assignments to make them more optimized!
 
 # 20160523   
-Dear Diary,
-Today I added skeleton code for an artisanal chat bot, and wrote more unittests.
+Dear Diary,   
+Today I added skeleton code for an artisanal chat bot, and wrote more unit tests.
 
 # 20160520   
-Dear Diary,
+Dear Diary,   
 MVP complete! Celebration time!
 
 # 20160519   
