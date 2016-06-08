@@ -1,6 +1,15 @@
 # 20160607
 Dear Diary,   
-I got stressed while thinking about Career Day, and coded up a small feature to reduce my anxiety. Now the bot can display a plot summary of a movie given the title. 
+I got stressed while thinking about Career Day, and coded up a small feature to reduce my anxiety. Now the bot can display a plot summary of a movie given the title. We're technically in code freeze...
+
+# 20160608
+Dear Diary,   
+Today is Career Day. It's like speed dating but with companies.  
+
+# 20160607
+Dear Diary,   
+I got stressed while thinking about Career Day, and coded up a small feature to reduce my anxiety.   
+Now the bot can display a plot summary of a movie given the title. 
 
 # 20160606
 Dear Diary,   
