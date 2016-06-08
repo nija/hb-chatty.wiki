@@ -9,7 +9,8 @@ Now the bot can display a plot summary of a movie given the title. Also, I updat
 
 # 20160606
 Dear Diary,   
-I started making all the stuff responsive. The site is now usable on mobile! I then started making another bot and realized I needed a timer class, which I then built but did not incorporate into the main project.
+I started making all the stuff responsive and displaying relative chat message times instead of absolute times. The site is now usable on mobile!   
+I then started making another bot and realized I needed a timer class, which I then built but did not incorporate into the main project.
 
 # 20160605
 Dear Diary,   
